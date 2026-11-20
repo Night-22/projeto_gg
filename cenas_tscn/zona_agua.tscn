@@ -1094,6 +1094,7 @@ tile_set = ExtResource("1_povg2")
 
 [node name="MedalhaoAgua" parent="." unique_id=1599843702 instance=ExtResource("22_jwv16")]
 position = Vector2(281, -1140)
+id_instancia = "medalhao_agua_1"
 
 [node name="AmuletoVida" parent="." unique_id=274175790 instance=ExtResource("23_gho3u")]
 position = Vector2(1878, -1220)

@@ -335,6 +335,9 @@ colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1)
 [sub_resource type="GradientTexture1D" id="GradientTexture1D_pg1l0"]
 gradient = SubResource("Gradient_0qkva")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(63, 79)
+
 [node name="SalaPortaElemental" type="Node2D" unique_id=581728117]
 
 [node name="fundo" type="TileMapLayer" parent="." unique_id=1926403406]
@@ -367,11 +370,12 @@ position = Vector2(12, 30)
 scale = Vector2(20.272654, 14.400421)
 
 [node name="PortaElemental" type="StaticBody2D" parent="." unique_id=75627641]
-position = Vector2(118, 112)
+position = Vector2(133, 112)
 script = ExtResource("7_portaelem")
 area_transicao_path = NodePath("AreaTransicaoBoss")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="PortaElemental" unique_id=1373633947]
+position = Vector2(-12, 0)
 sprite_frames = SubResource("SpriteFrames_portaelem")
 animation = &"fechada"
 
@@ -475,6 +479,13 @@ material = SubResource("ShaderMaterial_7270b")
 offset_right = 319.0
 offset_bottom = 238.0
 texture = SubResource("GradientTexture1D_pg1l0")
+
+[node name="StaticBody2D5" type="StaticBody2D" parent="." unique_id=1073276583]
+position = Vector2(158, 61)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D5" unique_id=2054530077]
+position = Vector2(3.5, -3.5)
+shape = SubResource("RectangleShape2D_yf5fn")
 
 [connection signal="body_entered" from="PortaElemental/Area2D" to="PortaElemental" method="_on_area_2d_body_entered"]
 [connection signal="body_exited" from="PortaElemental/Area2D" to="PortaElemental" method="_on_area_2d_body_exited"]

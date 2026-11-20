@@ -1019,6 +1019,7 @@ tile_set = SubResource("TileSet_57qmd")
 
 [node name="MedalhaoFogo" parent="." unique_id=1107021835 instance=ExtResource("5_hy3be")]
 position = Vector2(1534, -1143)
+id_instancia = "medalhao_fogo_1"
 
 [node name="AmuletoMana" parent="MedalhaoFogo" unique_id=1783851345 instance=ExtResource("6_d4swy")]
 position = Vector2(-2474, 146)
