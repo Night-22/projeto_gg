@@ -696,6 +696,7 @@ script = ExtResource("15_passagem")
 area_transicao_path = NodePath("../AreaPassagemRaio")
 
 [node name="Sprite2D" type="Sprite2D" parent="PassagemLateral" unique_id=1284055559]
+visible = false
 scale = Vector2(0.09375, 0.703125)
 texture = ExtResource("6_parede")
 

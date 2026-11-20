@@ -10,10 +10,10 @@ config_version=5
 
 [application]
 
-config/name="projeto gg"
+config/name="The Arcanum Corsaires"
 run/main_scene="res://cenas_tscn/menus/main_menu.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://cqfnlfsrqnudn"
 
 [autoload]
 
