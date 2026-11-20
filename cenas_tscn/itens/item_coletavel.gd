@@ -1,6 +1,8 @@
 extends Area2D
 
+
 @export var item_id: String
+@export var id_instancia: String
 @export var item_nome: String
 @export var item_icone_path: String
 @export var item_quantidade: int = 1
@@ -17,7 +19,17 @@ var duracao_flutuacao := 0.9
 @onready var sprite: AnimatedSprite2D = $Sprite2D
 
 
+@export var id_item: String = ""
+
+
 func _ready() -> void:
+	await get_tree().process_frame
+
+	var player = get_tree().get_first_node_in_group("Player")
+
+	if player != null and player.coletavel_ja_foi_obtido(id_instancia):
+		queue_free()
+
 	body_entered.connect(_on_body_entered)
 	iniciar_flutuacao()
 	sprite.play("default")
@@ -66,9 +78,12 @@ func coletar() -> void:
 
 	if !player.has_method("adicionar_item"):
 		return
-
+	
+	print(id_instancia)
 	player.adicionar_item(item_id, item_nome, item_icone_path, item_quantidade)
+	player.marcar_coletavel_obtido(id_instancia)
 
+	
 	var mostrar_popup := true
 
 	if player.identificar_amuleto(item_id):

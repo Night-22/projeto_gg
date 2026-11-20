@@ -18,8 +18,8 @@ var tween_botao: Tween
 @onready var botao_ir_1 = get_node("ir_ate_primeiro_andar")
 @onready var botao_ir_2 = get_node("ir_ate_segundo_andar")
 @onready var botao_ir_3 = get_node_or_null("ir_ate_terceiro_andar")
-@onready var botao_ir_4 = get_node("ir_ate_quarto_andar")
-@onready var botao_ir_5 = get_node("ir_ate_quinto_andar")
+@onready var botao_ir_4 = get_node_or_null("ir_ate_quarto_andar")
+@onready var botao_ir_5 = get_node_or_null("ir_ate_quinto_andar")
 
 
 var andar_atual: int = 1

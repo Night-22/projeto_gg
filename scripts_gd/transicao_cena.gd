@@ -67,7 +67,8 @@ var zonas = {
 func _on_body_entered(body: Node2D) -> void:
 	if !body.is_in_group("Player"):
 		return
-
+		
+	
 	body.lock_player()
 
 	var caminho_cena = zonas.get(cena_destino)

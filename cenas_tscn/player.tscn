@@ -612,7 +612,7 @@ position = Vector2(0, 1)
 shape = SubResource("RectangleShape2D_xojfc")
 debug_color = Color(0.991069, 0, 0.27625036, 0.41960785)
 
-[node name="attackHitBox" type="Area2D" parent="." unique_id=767947414]
+[node name="attackHitBox" type="Area2D" parent="." unique_id=767947414 groups=["ataque"]]
 
 [node name="collision" type="CollisionShape2D" parent="attackHitBox" unique_id=1467424342]
 position = Vector2(26, -1.4901163e-08)

@@ -1073,6 +1073,7 @@ scale = Vector2(0.43570337, 0.4556439)
 
 [node name="AmuletoDano" parent="." unique_id=1127651677 instance=ExtResource("20_3a7g3")]
 position = Vector2(359, -421)
+id_instancia = "amuleto_dano_agua"
 
 [node name="plataforma_furavel9" parent="." unique_id=1031864862 instance=ExtResource("9_w5hnf")]
 position = Vector2(1105, -510)
@@ -1096,9 +1097,11 @@ position = Vector2(281, -1140)
 
 [node name="AmuletoVida" parent="." unique_id=274175790 instance=ExtResource("23_gho3u")]
 position = Vector2(1878, -1220)
+id_instancia = "amuleto_vida_agua"
 
 [node name="AmuletoMana" parent="." unique_id=1783851345 instance=ExtResource("24_8vs6r")]
 position = Vector2(122, -877)
+id_instancia = "amuleto_mana_agua"
 
 [node name="plataforma_furavel10" parent="." unique_id=1724775804 instance=ExtResource("9_w5hnf")]
 position = Vector2(632, -988)

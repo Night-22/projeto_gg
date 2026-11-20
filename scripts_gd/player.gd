@@ -212,6 +212,8 @@ var esta_morrendo := false
 
 var inventario_itens: Array = []
 var itens_vistos: Array = []
+#id dele no mapa
+var coletaveis_obtidos: Array[String] = []
 
 var current_element = -1
 var imbued_element = -1
@@ -699,6 +701,15 @@ func identificar_amuleto(id: String) -> bool:
 	return id == amuleto_vida_id or id == amuleto_mana_id or id == amuleto_dano_id
 
 
+func coletavel_ja_foi_obtido(id_instancia: String) -> bool:
+	return coletaveis_obtidos.has(id_instancia)
+
+
+func marcar_coletavel_obtido(id_instancia: String) -> void:
+	if !coletaveis_obtidos.has(id_instancia):
+		coletaveis_obtidos.append(id_instancia)
+
+
 func item_ja_foi_visto(id: String) -> bool:
 	return itens_vistos.has(id)
 
@@ -799,7 +810,8 @@ func obter_dados_save() -> Dictionary:
 		"medalhao_ativo": medalhao_ativo,
 		"checkpoint_cena": caminho_cena,
 		"checkpoint_pos_x": respawn_position.x,
-		"checkpoint_pos_y": respawn_position.y
+		"checkpoint_pos_y": respawn_position.y,
+		"coletaveis_obtidos": coletaveis_obtidos.duplicate()
 	}
 
 
@@ -816,7 +828,7 @@ func aplicar_dados_save(dados: Dictionary) -> void:
 	almas_planta = int(dados.get("almas_planta", 0))
 
 	spell_inventory.clear()
-
+	
 	for spell_id in dados.get("magias_desbloqueadas", []):
 		spell_inventory.append(int(spell_id))
 
@@ -831,6 +843,11 @@ func aplicar_dados_save(dados: Dictionary) -> void:
 
 	for id in dados.get("itens_vistos", []):
 		itens_vistos.append(String(id))
+
+	coletaveis_obtidos.clear()
+
+	for id in dados.get("coletaveis_obtidos", []):
+		coletaveis_obtidos.append(String(id))
 
 	atualizar_atributos_amuletos()
 

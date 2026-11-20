@@ -1055,6 +1055,7 @@ scale = Vector2(0.33121583, 0.5904112)
 
 [node name="AmuletoDano" parent="Cipos" unique_id=1127651677 instance=ExtResource("15_iev4q")]
 position = Vector2(266, -42)
+id_instancia = "amuleto_dano_terra"
 
 [node name="water" parent="." unique_id=1816425327 instance=ExtResource("7_xjtag")]
 position = Vector2(-96, -285)
@@ -1156,6 +1157,7 @@ shape = SubResource("RectangleShape2D_42ld6")
 
 [node name="AmuletoVida" parent="." unique_id=274175790 instance=ExtResource("16_rkvc6")]
 position = Vector2(296, -847)
+id_instancia = "amuleto_vida_terra"
 
 [node name="colisao_esconder_medalhao" type="Area2D" parent="." unique_id=1898233569]
 

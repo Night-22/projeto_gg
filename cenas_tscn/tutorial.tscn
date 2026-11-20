@@ -562,7 +562,7 @@ position = Vector2(1526, 257)
 script = ExtResource("25_vqqwn")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CameraLockArea2" unique_id=1013089871]
-position = Vector2(-1.5, -292)
+position = Vector2(-1, -299)
 shape = SubResource("RectangleShape2D_2j2di")
 
 [node name="HUD_Tutorial" type="CanvasLayer" parent="." unique_id=1036287891]

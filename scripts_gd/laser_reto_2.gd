@@ -92,8 +92,8 @@ func acertou_jogador() -> void:
 		return
 
 	var objeto = hit_impact.get_collider()
-
-	if objeto.is_in_group("Player"):
+	
+	if objeto.is_in_group("Player") and not objeto.is_in_group("ataque"):
 		if objeto.current_state == objeto.State.DEAD:
 			return
 		objeto.receber_dano(5, global_position.x)

@@ -167,3 +167,5 @@ func finalizar() -> void:
 	transicao_material = null
 
 	trocando_cena = false
+	
+	

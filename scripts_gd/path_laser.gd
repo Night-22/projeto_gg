@@ -115,5 +115,5 @@ func acertou_jogador() -> void:
 
 	var pai = objeto.get_parent()
 
-	if pai != null and pai.is_in_group("Player"):
-		pai.receber_dano(5, global_position.x * 0.5)
+	#if pai != null and pai.is_in_group("Player"):
+		#pai.receber_dano(5, global_position.x * 0.5)

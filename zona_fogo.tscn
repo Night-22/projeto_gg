@@ -1022,13 +1022,16 @@ position = Vector2(1534, -1143)
 
 [node name="AmuletoMana" parent="MedalhaoFogo" unique_id=1783851345 instance=ExtResource("6_d4swy")]
 position = Vector2(-2474, 146)
+id_instancia = "amuleto_mana_fogo"
 
 [node name="AmuletoDano" parent="." unique_id=1127651677 instance=ExtResource("7_8otgr")]
 position = Vector2(1458, -1141)
 scale = Vector2(0.25, 0.25)
+id_instancia = "amuleto_dano_fogo"
 
 [node name="AmuletoVida" parent="." unique_id=274175790 instance=ExtResource("8_ewrbq")]
 position = Vector2(-584, -674)
+id_instancia = "amuleto_vida_fogo"
 
 [node name="Player" parent="." unique_id=2135435064 instance=ExtResource("1_ay6od")]
 position = Vector2(-536, -72)
