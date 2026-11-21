@@ -6,6 +6,7 @@ var direcao := Vector2.RIGHT
 
 func _physics_process(delta):
 	global_position += direcao * velocidade * delta
+	rotation = direcao.angle()
 
 
 func _on_body_entered(body: Node2D) -> void:

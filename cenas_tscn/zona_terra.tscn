@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cn6ny6stqnxho" path="res://cenas_tscn/player.tscn" id="2_018e7"]
 [ext_resource type="PackedScene" uid="uid://dyo62kew5k4jp" path="res://cenas_tscn/prefabs/cipo.tscn" id="3_lkf20"]
 [ext_resource type="Script" uid="uid://be0vhv04oy7ub" path="res://cenas_tscn/prefabs/bancada.gd" id="3_tfd4s"]
-[ext_resource type="Texture2D" uid="uid://cdh82hsiqsdqk" path="res://placeholder/goat_do_mal.jpg" id="4_a7ej3"]
+[ext_resource type="Texture2D" uid="uid://eybh85gwprjw" path="res://assets/menus/bancada.jpg" id="4_42ld6"]
 [ext_resource type="Texture2D" uid="uid://b151448eho8sc" path="res://assets/tilemap (2).png" id="4_lkf20"]
 [ext_resource type="PackedScene" uid="uid://c7inqq1bh8uw5" path="res://cenas_tscn/prefabs/plataforma_furavel.tscn" id="5_gb5mo"]
 [ext_resource type="PackedScene" uid="uid://c4l1q15settn4" path="res://cenas_tscn/inimigos_tscn/planta_carnivora.tscn" id="5_x1hyi"]
@@ -764,7 +764,7 @@ script = ExtResource("3_tfd4s")
 [node name="Sprite2D" type="Sprite2D" parent="Bancada" unique_id=184563544]
 position = Vector2(0.5, -0.5)
 scale = Vector2(0.09357797, 0.09450172)
-texture = ExtResource("4_a7ej3")
+texture = ExtResource("4_42ld6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Bancada" unique_id=963571565]
 position = Vector2(0, -1)
@@ -779,7 +779,7 @@ script = ExtResource("3_tfd4s")
 [node name="Sprite2D" type="Sprite2D" parent="Bancada2" unique_id=2145821532]
 position = Vector2(0.5, -0.5)
 scale = Vector2(0.09357797, 0.09450172)
-texture = ExtResource("4_a7ej3")
+texture = ExtResource("4_42ld6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Bancada2" unique_id=1286349881]
 position = Vector2(0, -1)
@@ -794,7 +794,7 @@ script = ExtResource("3_tfd4s")
 [node name="Sprite2D" type="Sprite2D" parent="Bancada3" unique_id=1649891022]
 position = Vector2(0.5, -0.5)
 scale = Vector2(0.09357797, 0.09450172)
-texture = ExtResource("4_a7ej3")
+texture = ExtResource("4_42ld6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Bancada3" unique_id=576899591]
 position = Vector2(0, -1)

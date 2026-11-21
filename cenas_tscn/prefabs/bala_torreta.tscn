@@ -1,18 +1,25 @@
 [gd_scene format=3 uid="uid://g6btgdy5ikcl"]
 
-[ext_resource type="Texture2D" uid="uid://cdh82hsiqsdqk" path="res://placeholder/goat_do_mal.jpg" id="1_4yx7j"]
 [ext_resource type="Script" uid="uid://dcve2v07leqrg" path="res://scripts_gd/bala_torreta.gd" id="1_fpcbk"]
+[ext_resource type="Shader" uid="uid://c8e7fle4d4fxf" path="res://gdshader/flash.gdshader" id="2_bhwb8"]
+[ext_resource type="Texture2D" uid="uid://klqlchbnvny8" path="res://assets/torreta/Sprite-000324.png" id="3_x01na"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_x01na"]
+shader = ExtResource("2_bhwb8")
+shader_parameter/flash_color = Color(1, 1, 1, 1)
+shader_parameter/flash_amount = 0.2890000137275
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
-size = Vector2(18, 5)
+size = Vector2(15, 4.5)
 
 [node name="bala_torreta" type="Area2D" unique_id=2079882264]
 script = ExtResource("1_fpcbk")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=280075322]
 modulate = Color(0.87600714, 0.8760071, 0, 1)
-scale = Vector2(0.031558946, 0.009093114)
-texture = ExtResource("1_4yx7j")
+material = SubResource("ShaderMaterial_x01na")
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_x01na")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=695741437]
 shape = SubResource("RectangleShape2D_g4v7s")

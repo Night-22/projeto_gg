@@ -1035,7 +1035,7 @@ position = Vector2(-584, -674)
 id_instancia = "amuleto_vida_fogo"
 
 [node name="Player" parent="." unique_id=2135435064 instance=ExtResource("1_ay6od")]
-position = Vector2(-536, -72)
+position = Vector2(-745, -883)
 scale = Vector2(1.1025465, 1)
 
 [node name="transicao" type="Node2D" parent="." unique_id=1512231452]
